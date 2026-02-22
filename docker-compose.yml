@@ -1,0 +1,30 @@
+services:
+  invoice-parser:
+    build: .
+    container_name: invoice-parser
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      # Mount samples for easy testing
+      - ./samples:/app/samples:ro
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # Optional: Ollama for local LLM (uncomment if needed)
+  # ollama:
+  #   image: ollama/ollama:latest
+  #   container_name: ollama
+  #   ports:
+  #     - "11434:11434"
+  #   volumes:
+  #     - ollama_data:/root/.ollama
+
+# volumes:
+#   ollama_data:

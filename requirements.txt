@@ -1,0 +1,25 @@
+# Web Framework
+fastapi
+uvicorn
+python-multipart
+
+# DSPy Framework
+dspy
+
+# LLM Providers
+anthropic
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Image Processing
+Pillow
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Utilities
+python-dotenv
