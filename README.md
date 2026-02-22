@@ -65,7 +65,7 @@ I chose `ChainOfThought` over basic `Predict` because:
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/yourusername/invoice-parser.git
+git clone https://github.com/BrianLlane444/invoice-parser.git
 cd invoice-parser
 ```
 
@@ -194,9 +194,9 @@ Configure via environment variables or `.env` file:
 |----------|-------------|---------|
 | `LLM_PROVIDER` | LLM backend: `anthropic`, `openai`, `ollama` | `anthropic` |
 | `ANTHROPIC_API_KEY` | Anthropic API key (required for Claude) | - |
-| `ANTHROPIC_MODEL` | Claude model to use | `claude-3-haiku-20240307` |
+| `ANTHROPIC_MODEL` | Claude model to use | `claude-sonnet-4-20250514` |
 | `OPENAI_API_KEY` | OpenAI API key (required for GPT) | - |
-| `OPENAI_MODEL` | OpenAI model to use | `gpt-4o-mini` |
+| `OPENAI_MODEL` | OpenAI model to use | `gpt-4o-mini (cheap)` |
 | `OLLAMA_BASE_URL` | Ollama server URL | `http://localhost:11434` |
 | `OLLAMA_MODEL` | Ollama model to use | `llava` |
 | `MAX_FILE_SIZE_MB` | Maximum upload size | `10` |
